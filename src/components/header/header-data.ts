@@ -81,12 +81,12 @@ export const productLinks: MegaMenuEntry[] = [
     description: "Trade from your browser, with nothing to install.",
     href: "/webapplication",
   },
-  {
-    icon: Code,
-    title: "GoPocket API",
-    description: "Automate your strategies with our trading APIs.",
-    href: "/gopocket-api",
-  },
+  // {
+  //   icon: Code,
+  //   title: "GoPocket API",
+  //   description: "Automate your strategies with our trading APIs.",
+  //   href: "/gopocket-api",
+  // },
   {
     icon: Gauge,
     title: "Scalper",

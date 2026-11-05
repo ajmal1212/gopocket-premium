@@ -136,7 +136,7 @@ export const signInServices: MegaMenuEntry[] = [
     icon: Briefcase,
     title: "Back office",
     description: "View contract notes, ledgers and account reports.",
-    href: "https://bo.gopocket.in/shrdbms/userlogin.ss",
+    href: "https://bo.gopocket.in/shrdbms2/login",
   },
   {
     icon: Landmark,

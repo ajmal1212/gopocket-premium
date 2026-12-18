@@ -1,0 +1,90 @@
+---
+import LegalPage from "../layouts/LegalPage.astro";
+---
+
+<LegalPage
+  title="GTT Order Policies and Procedure | GoPocket"
+  description="How GoPocket handles Good Till Triggered (GTT) orders: GTT Single and OCO triggers, one-year validity, e-DIS authorisation, corporate actions and client responsibilities."
+  heading="GTT Order Policies and Procedure"
+  intro="Handling of Good Till Cancelled Orders offered by Members to Clients"
+  currentPath="/gtt-order-policies-and-procedure"
+  canonical="/gtt-order-policies-and-procedure"
+>
+  <p>
+    ‘GTT order’ is a feature which allows a Client to place an order when a price hits a threshold set by the Client.
+    Also, client can set a stop loss and target for such orders. Once the condition as per set price threshold is met,
+    the order as per the price threshold set by the Client will be placed on the Exchanges.
+    <strong>The validity of the trigger is One Year.</strong> At all times while placing a GTT order, Clients are required
+    to maintain sufficient cash balance &amp; sufficient quantity of holdings/positions of the respective scrip in Client/s
+    respective trading account as per the order details. In case there is insufficient cash balance or insufficient quantity
+    of holdings/positions with respect to the GTT order at any point in time in Client/s trading and/or demat account, the
+    GTT order may be cancelled/failed. A notification is sent to CLIENT LOGIN DRIVE.
+  </p>
+
+  <h2 id="how-it-is-working">How it is working (once market open &amp; condition met)</h2>
+  <p>
+    The Good Till Triggered (GTT) feature is an order that stays active until the trigger condition is met. GTT orders
+    will be triggered after being matched for the condition set with the last traded price received from the exchange
+    during a live trading session.
+  </p>
+
+  <h3 id="types-of-gtt-orders">There are two types of GTT orders:</h3>
+  <ol>
+    <li>
+      <strong>GTT - Single:</strong> Only a single trigger can be set where the order is placed at the exchange when the Last
+      Traded Price (LTP) matches or breaches the trigger price. The single trigger can be used to enter new or exit positions.
+      In simple, place either Target or Stop Loss order for the Holding (OR) place new order for buying with lower price or
+      SL with higher price.
+    </li>
+    <li>
+      <strong>GTT – OCO (One Cancels Other):</strong> Both stop loss and target trigger can be set in an OCO trigger. When
+      either of the trigger/s is hit, the order is placed at the exchange, and the other trigger is cancelled.
+    </li>
+  </ol>
+
+  <h2 id="condition">Condition</h2>
+  <p>
+    <strong>For e-DIS Clients:</strong> If you place a GTT order to sell securities held in demat account, then clients should
+    need to authorize the holdings using CDSL TPIN. In case holdings are not authorised, or its validity has expired, a GTT
+    order for sale of securities held in your demat A/c will be rejected once triggered. This is not applicable if POA or
+    DDPI is submitted already.
+  </p>
+  <p>
+    The validity of a GTT (Good Till Triggered) for the equity segment is one year from the placement date. After one
+    year, the GTT will be automatically cancelled, but it can be re-created if necessary.
+  </p>
+  <p>
+    In case the Trigger Price is breached during any day (which may be caused due to a gap up or gap down opening at
+    market opening/no matches found for the GTT order while triggered), an order shall be placed at the limit price
+    selected by the Client shall be cancelled at the end of such trading session; in case such limit price is not met
+    during the day.
+  </p>
+
+  <h2 id="corporate-actions">Handling GTT Orders in case of Corporate Actions</h2>
+  <p>
+    In case there is a change in exchange series or any corporate action, such as; splits, bonuses, dividends of
+    extraordinary nature (above 5% of market price), merger, reverse mergers, amalgamations, takeover, delisting, rights
+    issue, etc. where there is a significant impact/change in the scrip price, the GTT orders may be cancelled at the
+    sole discretion of our RMS Team, 1 day prior to the Ex-date of such corporate action effect taking place on the
+    stock price and the client/s will be intimated.
+  </p>
+
+  <h2 id="other-important-points">Other Important Points</h2>
+  <p>
+    The onus of checking for a pending GTT order for a scrip before placing any new order(s) for the same scrip from the
+    order window, positions page, or via call and trade lies on the Client.
+  </p>
+  <p>
+    If the Client converts position taken from a GTT order i.e Intraday to Delivery or Delivery to Intraday, the onus to
+    cancel connected target or stop-loss leg lies on the Client.
+  </p>
+  <p>GTT orders for derivative contracts are only valid for the lifetime of the contract only.</p>
+  <p>
+    GoPocket, at all times, bears no liability towards the Clients for any reason whatsoever with respect to using the
+    ‘GTT order’ feature; including but not limited to, non-execution of any order using the ‘GTT order’ feature/either
+    leg of the order, any opportunity loss for non-execution of such orders/trades, any cancellation or non-placement of
+    any orders and any such other claims which may arise from Clients with respect to using the ‘GTT order’ feature.
+  </p>
+
+  <p><strong>Reviewed on 16-05-2026</strong></p>
+</LegalPage>
